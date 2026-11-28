@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # 8:00 AM Jamaica (UTC-5) every Saturday; analyst-coordinated refresh 2026-09-12
-    - cron: '0 13 * * 6'
+    - cron: '17 13 * * 6'
   push:
     branches: [main]
     paths:
@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: weekly-jse-main-market
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   refresh:
