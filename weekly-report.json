@@ -1,140 +1,141 @@
 {
-  "generatedAt": "2026-11-28T20:13:36.989Z",
-  "marketDataDate": "2026-11-27",
-  "previousSnapshot": "2026-11-21.json",
+  "generatedAt": "2026-12-05T21:23:32.892Z",
+  "marketDataDate": "2026-12-04",
+  "previousSnapshot": "2026-11-28.json",
   "universeCount": 54,
   "ratingChanges": [],
   "zoneChanges": [
     {
       "ticker": "SML",
-      "from": "IN",
-      "to": "BELOW",
-      "price": 5.46,
+      "from": "BELOW",
+      "to": "IN",
+      "price": 6.73,
       "buyZone": "J$6.50–7.50",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-12-04",
+      "officialFridayPrice": true
+    },
+    {
+      "ticker": "SIL",
+      "from": "ABOVE",
+      "to": "IN",
+      "price": 3,
+      "buyZone": "J$2.60–3.00",
+      "priceDate": "2026-12-04",
       "officialFridayPrice": true
     }
   ],
   "weeklyMoves": [
     {
-      "ticker": "ENERGY",
-      "w1": -27.84,
-      "price": 0.79,
+      "ticker": "MTL",
+      "w1": -26.95,
+      "price": 9.35,
+      "rating": "WATCH",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "MPCCEL",
+      "w1": -15.71,
+      "price": 48.67,
       "rating": "AVOID",
       "performanceSource": "SA",
-      "priceDate": "2026-11-27"
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "SALF",
+      "w1": -13.58,
+      "price": 3.43,
+      "rating": "HOLD",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "GENAC",
+      "w1": 12.5,
+      "price": 8.52,
+      "rating": "HOLD",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "JP",
+      "w1": -8.94,
+      "price": 18.05,
+      "rating": "WATCH",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "MJE",
+      "w1": -8.75,
+      "price": 7.4,
+      "rating": "AVOID",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "CAR",
+      "w1": -7.55,
+      "price": 29.27,
+      "rating": "WATCH",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "SML",
+      "w1": -7.33,
+      "price": 6.73,
+      "rating": "BUY",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "MGL",
+      "w1": -7.04,
+      "price": 5.09,
+      "rating": "AVOID",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
+    },
+    {
+      "ticker": "SCIJMD",
+      "w1": 6.62,
+      "price": 13.06,
+      "rating": "WATCH",
+      "performanceSource": "SA",
+      "priceDate": "2026-12-04"
     },
     {
       "ticker": "PAL",
-      "w1": 26,
-      "price": 0.33,
+      "w1": 6.35,
+      "price": 0.68,
       "rating": "AVOID",
       "performanceSource": "SA",
-      "priceDate": "2026-11-20"
+      "priceDate": "2026-12-04"
     },
     {
-      "ticker": "QWI",
-      "w1": 16.88,
-      "price": 0.91,
-      "rating": "BUY",
+      "ticker": "KPREIT",
+      "w1": 6.18,
+      "price": 13.06,
+      "rating": "HOLD",
       "performanceSource": "SA",
-      "priceDate": "2026-11-27"
+      "priceDate": "2026-12-04"
     },
     {
-      "ticker": "LASM",
-      "w1": 15.58,
-      "price": 11.23,
-      "rating": "BUY",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "BRG",
-      "w1": 12.16,
-      "price": 7.64,
+      "ticker": "RJR",
+      "w1": 5.98,
+      "price": 1.2,
       "rating": "AVOID",
       "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "VMIL",
-      "w1": -11.58,
-      "price": 2.75,
-      "rating": "WATCH",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
+      "priceDate": "2026-12-04"
     },
     {
       "ticker": "LASD",
-      "w1": 8.49,
-      "price": 5.71,
+      "w1": -5.96,
+      "price": 5.35,
       "rating": "BUY",
       "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "SJ",
-      "w1": -8.31,
-      "price": 43.5,
-      "rating": "BUY",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "WIPT",
-      "w1": -8.27,
-      "price": 9.96,
-      "rating": "AVOID",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "NCBFG",
-      "w1": -7.55,
-      "price": 75.99,
-      "rating": "BUY",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "ASBH",
-      "w1": -7.54,
-      "price": 15.99,
-      "rating": "WATCH",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "SRFJMD",
-      "w1": 6.26,
-      "price": 9.98,
-      "rating": "WATCH",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-20"
-    },
-    {
-      "ticker": "JBG",
-      "w1": -5.92,
-      "price": 14.25,
-      "rating": "AVOID",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "PROVEN",
-      "w1": -5.84,
-      "price": 9.99,
-      "rating": "WATCH",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
-    },
-    {
-      "ticker": "JMMBGL",
-      "w1": -5.26,
-      "price": 18,
-      "rating": "WATCH",
-      "performanceSource": "SA",
-      "priceDate": "2026-11-27"
+      "priceDate": "2026-12-04"
     }
   ],
   "valuationChanges": [],
@@ -143,13 +144,13 @@
       "SCIJMD",
       "SELECTF",
       "SML",
+      "SALF",
       "CCC",
       "LASM",
-      "CAR",
-      "SALF",
       "BIL",
-      "LASD",
-      "KPREIT"
+      "KPREIT",
+      "QAINC",
+      "CAR"
     ],
     "previous": [
       "SCIJMD",
@@ -157,19 +158,17 @@
       "SML",
       "CCC",
       "LASM",
-      "SALF",
-      "JSE",
       "CAR",
-      "LASD",
-      "QAINC"
-    ],
-    "entered": [
+      "SALF",
       "BIL",
+      "LASD",
       "KPREIT"
     ],
-    "exited": [
-      "JSE",
+    "entered": [
       "QAINC"
+    ],
+    "exited": [
+      "LASD"
     ]
   },
   "portfolios": {
@@ -177,23 +176,23 @@
       "now": [
         {
           "ticker": "GHL",
-          "pct": 22
+          "pct": 21
         },
         {
           "ticker": "MASSY",
           "pct": 16
         },
         {
+          "ticker": "SIL",
+          "pct": 15
+        },
+        {
           "ticker": "JSE",
           "pct": 15
         },
         {
-          "ticker": "SIL",
-          "pct": 14
-        },
-        {
           "ticker": "SML",
-          "pct": 13
+          "pct": 12
         },
         {
           "ticker": "EPLY",
@@ -201,23 +200,11 @@
         },
         {
           "ticker": "SALF",
-          "pct": 9
+          "pct": 10
         }
       ],
-      "changes": [
-        {
-          "ticker": "SALF",
-          "pct": 9,
-          "previousPct": 0,
-          "delta": 9
-        }
-      ],
-      "exits": [
-        {
-          "ticker": "QWI",
-          "previousPct": 10
-        }
-      ]
+      "changes": [],
+      "exits": []
     },
     "growth": {
       "now": [
@@ -257,6 +244,10 @@
       "now": [
         {
           "ticker": "SML",
+          "pct": 14
+        },
+        {
+          "ticker": "SALF",
           "pct": 15
         },
         {
@@ -268,25 +259,21 @@
           "pct": 14
         },
         {
-          "ticker": "SALF",
+          "ticker": "KPREIT",
+          "pct": 14
+        },
+        {
+          "ticker": "EPLY",
           "pct": 14
         },
         {
           "ticker": "LASD",
           "pct": 14
-        },
-        {
-          "ticker": "KPREIT",
-          "pct": 14
-        },
-        {
-          "ticker": "QWI",
-          "pct": 14
         }
       ],
       "changes": [
         {
-          "ticker": "QWI",
+          "ticker": "EPLY",
           "pct": 14,
           "previousPct": 0,
           "delta": 14
@@ -294,14 +281,14 @@
       ],
       "exits": [
         {
-          "ticker": "JSE",
+          "ticker": "QWI",
           "previousPct": 14
         }
       ]
     }
   },
   "priceCoverage": {
-    "verifiedFriday": 45,
+    "verifiedFriday": 48,
     "unverified": [
       {
         "ticker": "SGJ",
@@ -319,18 +306,8 @@
         "priceSource": "SA"
       },
       {
-        "ticker": "PAL",
-        "priceDate": "2026-11-20",
-        "priceSource": "SA"
-      },
-      {
         "ticker": "PJX",
         "priceDate": null,
-        "priceSource": "SA"
-      },
-      {
-        "ticker": "PULS",
-        "priceDate": "2026-11-20",
         "priceSource": "SA"
       },
       {
@@ -341,11 +318,6 @@
       {
         "ticker": "SELECTMD",
         "priceDate": "2026-11-06",
-        "priceSource": "SA"
-      },
-      {
-        "ticker": "SRFJMD",
-        "priceDate": "2026-11-20",
         "priceSource": "SA"
       }
     ]
